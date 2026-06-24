@@ -1,0 +1,55 @@
+@import 'tailwindcss';
+
+@source '../../vendor/laravel/framework/src/Illuminate/Pagination/resources/views/*.blade.php';
+@source '../../storage/framework/views/*.php';
+
+@theme {
+    --font-sans: 'Instrument Sans', ui-sans-serif, system-ui, sans-serif, 'Apple Color Emoji', 'Segoe UI Emoji',
+        'Segoe UI Symbol', 'Noto Color Emoji';
+}
+
+body {
+    @apply text-slate-900;
+    background-image:
+        radial-gradient(circle at 15% 10%, rgba(59, 130, 246, 0.08), transparent 0 20%),
+        radial-gradient(circle at 85% 0%, rgba(14, 165, 233, 0.05), transparent 0 18%),
+        linear-gradient(180deg, #f8fafc 0%, #eef2f7 100%);
+    background-attachment: fixed;
+    overflow-x: hidden;
+}
+
+.surface {
+    @apply bg-white border border-slate-200 shadow-[0_8px_24px_rgba(15,23,42,0.05)];
+}
+
+.surface-soft {
+    @apply bg-slate-50 border border-slate-200;
+}
+
+.pill {
+    @apply inline-flex items-center rounded-md px-2.5 py-1 text-xs font-semibold;
+}
+
+.btn-primary {
+    @apply inline-flex items-center justify-center rounded-md bg-sky-600 px-4 py-3 text-sm font-semibold text-white shadow-sm transition hover:bg-sky-700;
+}
+
+.btn-secondary {
+    @apply inline-flex items-center justify-center rounded-md border border-slate-200 bg-white px-4 py-3 text-sm font-semibold text-slate-700 transition hover:bg-slate-50;
+}
+
+.btn-danger {
+    @apply inline-flex items-center justify-center rounded-md border border-rose-200 bg-rose-50 px-4 py-3 text-sm font-semibold text-rose-700 transition hover:bg-rose-100;
+}
+
+.btn-warning {
+    @apply inline-flex items-center justify-center rounded-md bg-amber-400 px-4 py-3 text-sm font-semibold text-slate-950 shadow-sm transition hover:bg-amber-500;
+}
+
+.soft-grid {
+    background-image:
+        linear-gradient(rgba(15, 23, 42, 0.04) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(15, 23, 42, 0.04) 1px, transparent 1px);
+    background-size: 28px 28px;
+    mask-image: radial-gradient(circle at center, black 45%, transparent 92%);
+}
